@@ -11,26 +11,9 @@
    * Ping Pong Pairing - loop of Test-Driven Development(till one runs into errors then they switch).
    * Strong Style - Navigator decides all 
 ## Significant Pair Programming Markers
-# During Pairing
-* Let me drive
-* Could you assist me?
-* Let’s do it together
-* Here’s my plan
-* What plan do you have in mind?
-* How does this code block work? Let’s perform unit test
-* I’m tired? What’s up?
-* I don’t get the point. Draw me a design
-* Did we overlook something?
-# Take a Short Break
-* Can we take a break?
-* Can we switch roles?
-* Let’s go out for a cup of coffee
-Remember
-* Don’t force it
-* Give your partner an opportunity to drive at the RIGHT time
-* Encourage open communication
-* Don’t ignore breaks
-* Trust
-* Identify your mistakes
-* Criticize yourself first
-* Slow down
+# How to Pair Program
+   * Well-defined small task to work on together.
+   * Define a a time limit. 
+   * Rely and support your partner 
+   * Sync up frequently and talk alot during sessions
+   
